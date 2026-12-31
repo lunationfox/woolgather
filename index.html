@@ -6,6 +6,9 @@
 <title>Woolgather: a cute Pomodoro timer with sheep</title>
 <meta name="description" content="Woolgather is a gentle Pomodoro focus timer for iPhone and iPad. Sheep graze and grow fluffy while you work, then float up as clouds when you take a break. Free, with no ads and no subscription.">
 <link rel="canonical" href="https://lunationfox.github.io/woolgather/">
+<link rel="alternate" hreflang="en" href="https://lunationfox.github.io/woolgather/">
+<link rel="alternate" hreflang="ja" href="https://lunationfox.github.io/woolgather/ja/">
+<link rel="alternate" hreflang="x-default" href="https://lunationfox.github.io/woolgather/">
 <link rel="icon" href="img/icon.jpg">
 <meta name="apple-itunes-app" content="app-id=6843481598">
 <meta property="og:type" content="website">
@@ -16,86 +19,21 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Woolgather: Pomodoro Sheep","operatingSystem":"iOS 15.0 or later","applicationCategory":"ProductivityApplication","description":"A gentle Pomodoro focus timer with a flock of sheep, for iPhone and iPad.","url":"https://lunationfox.github.io/woolgather/","downloadUrl":"https://apps.apple.com/app/id6843481598","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Lunation Fox"}}
 </script>
-<style>
-@font-face { font-family: Daruma; src: url(DarumadropOne-Regular.ttf); font-display: swap; }
-:root { color-scheme: light; --ink: #2c2a25; --paper: #ede7db; --card: #fbf8f1; --lily: #865a65; --sky: #a9d0f5; --night: #232c63; }
-* { box-sizing: border-box; min-width: 0; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", sans-serif; overflow-x: clip; }
-h1, h2, h3, .btn, .pill, nav { font-family: Daruma, ui-rounded, sans-serif; font-weight: 400; }
-h1 { font-size: clamp(52px, 8vw, 92px); line-height: 1; margin: 0; }
-h2 { font-size: clamp(32px, 4.4vw, 50px); line-height: 1.1; margin: 0 0 14px; text-wrap: balance; }
-h3 { font-size: 23px; line-height: 1.25; margin: 0 0 6px; }
-p { margin: 0 0 12px; max-width: 60ch; }
-img { max-width: 100%; height: auto; display: block; }
-a { color: inherit; text-underline-offset: 3px; }
-:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 8px; }
-.band { padding: clamp(56px, 8vw, 104px) max(5vw, 20px); }
-.in { max-width: 1120px; margin: 0 auto; }
-
-.hero { position: relative; height: clamp(620px, 100svh, 900px); overflow: hidden; background: var(--sky); }
-.hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
-.top { position: relative; z-index: 3; padding: 18px max(5vw, 20px) 0; }
-nav { display: flex; gap: 22px; justify-content: flex-end; font-size: 18px; }
-nav a { text-decoration: none; padding: 10px 0; }
-nav a:hover { text-decoration: underline; }
-.words { margin-top: clamp(12px, 4vh, 48px); }
-.words p { font: 400 clamp(21px, 2.6vw, 29px)/1.3 Daruma, ui-rounded, sans-serif; margin: 12px 0 22px; }
-.btn { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-size: 20px; line-height: 1; padding: 17px 26px; border-radius: 99px; }
-.btn:hover { background: #48443b; }
-.pill { position: absolute; z-index: 4; left: max(5vw, 20px); bottom: 22px; font-size: 17px; line-height: 1; padding: 14px 20px; border: 0; border-radius: 99px; background: #fffdf8; color: var(--ink); cursor: pointer; }
-.pill:hover { background: #fff; }
-
-.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 4vw, 56px); margin: 44px 0 0; padding: 0; list-style: none; }
-.shot { width: 100%; max-width: 300px; border-radius: 34px; margin-bottom: 20px; }
-
-.monet { background: var(--lily); color: #fff; overflow: hidden; }
-.monet .in, .free .in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.pair img { border-radius: 28px; }
-.pair img:last-child { transform: translateY(36px); }
-
-.free { background: var(--sky); }
-.free ul { margin: 0 0 18px; padding: 0; list-style: none; font: 400 23px/1.6 Daruma, ui-rounded, sans-serif; }
-.free img { width: min(100%, 300px); margin: 0 auto; border-radius: 34px; }
-
-.faq { display: grid; grid-template-columns: 1fr 1fr; gap: 34px clamp(32px, 6vw, 88px); margin-top: 36px; }
-.faq p { margin: 0; }
-
-.more { background: var(--card); }
-.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 40px clamp(32px, 6vw, 88px); margin-top: 32px; }
-.apps article { display: grid; grid-template-columns: 104px 1fr; gap: 22px; align-items: start; }
-.apps img { width: 104px; border-radius: 24px; }
-
-footer { background: var(--night) url(img/sky-night.jpg) center top / cover; color: #fff; }
-footer .in { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; }
-footer svg { width: 54px; height: 54px; }
-footer b { font: 400 23px/1 Daruma, ui-rounded, sans-serif; margin-right: auto; }
-footer a { padding: 10px 0; }
-
-@media (max-width: 760px) {
-  .monet .in, .free .in, .faq, .apps { grid-template-columns: minmax(0, 1fr); }
-  .steps { grid-template-columns: minmax(0, 1fr); gap: 44px; }
-  .steps li { display: grid; grid-template-columns: 42% 1fr; gap: 20px; align-items: center; }
-  .shot { margin: 0; border-radius: 22px; }
-  .pair { gap: 14px; margin-bottom: 36px; }
-  .free img { width: 240px; }
-  footer b { width: 100%; }
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="hero" id="hero">
-  <video id="film" muted loop playsinline aria-label="Sheep graze and grow in a meadow, float up as clouds, then fall softly back"></video>
+  <video id="film" data-img="img/" muted loop playsinline aria-label="Sheep graze and grow in a meadow, float up as clouds, then fall softly back"></video>
   <div class="top"><div class="in">
-    <nav><a href="#faq">Questions</a><a href="#more">More apps</a></nav>
+    <nav><a href="#faq">Questions</a><a href="#more">More apps</a><a href="ja/" lang="ja" hreflang="ja">日本語</a></nav>
     <div class="words">
       <h1>Woolgather</h1>
       <p>A cute focus timer<br>with a flock of sheep.</p>
       <a class="btn" href="https://apps.apple.com/app/id6843481598">Free on the App Store</a>
     </div>
   </div></div>
-  <button class="pill" id="go" type="button">Pause</button>
+  <button class="pill" id="go" type="button" data-play="Play" data-pause="Pause">Pause</button>
 </header>
 
 <main>
@@ -161,18 +99,6 @@ footer a { padding: 10px 0; }
   <a href="mailto:lunation.fox@gmail.com">Email</a>
 </div></footer>
 
-<script>
-{
-  const film = document.getElementById('film'), go = document.getElementById('go'), tall = matchMedia('(max-aspect-ratio: 4/5)');
-  let still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const label = () => { go.textContent = film.paused ? 'Play' : 'Pause'; };
-  const play = () => film.play().catch(label);
-  const load = () => { const n = tall.matches ? 'tall' : 'wide'; film.poster = `img/hero-${n}.jpg`; film.src = `img/hero-${n}.mp4`; if (!still) play(); label(); };
-  film.onplay = film.onpause = label;
-  go.onclick = () => { still = !film.paused; still ? film.pause() : play(); };
-  tall.onchange = load;
-  load();
-}
-</script>
+<script src="film.js"></script>
 </body>
 </html>

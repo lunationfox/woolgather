@@ -1,0 +1,62 @@
+@font-face { font-family: Daruma; src: url(DarumadropOne-Regular.ttf); font-display: swap; }
+@font-face { font-family: Daruma; src: url(YuseiMagic-site.woff2); font-display: swap; unicode-range: U+3005, U+4E00-9FFF, U+FF00-FFEF; }
+:root { color-scheme: light; --ink: #2c2a25; --paper: #ede7db; --card: #fbf8f1; --lily: #865a65; --sky: #a9d0f5; --night: #232c63; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", sans-serif; overflow-x: clip; }
+h1, h2, h3, .btn, .pill, nav { font-family: Daruma, ui-rounded, sans-serif; font-weight: 400; }
+h1 { font-size: clamp(52px, 8vw, 92px); line-height: 1; margin: 0; }
+h2 { font-size: clamp(32px, 4.4vw, 50px); line-height: 1.1; margin: 0 0 14px; text-wrap: balance; }
+h3 { font-size: 23px; line-height: 1.25; margin: 0 0 6px; }
+p { margin: 0 0 12px; max-width: 60ch; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 8px; }
+.band { padding: clamp(56px, 8vw, 104px) max(5vw, 20px); }
+.in { max-width: 1120px; margin: 0 auto; }
+.hero { position: relative; height: clamp(620px, 100svh, 900px); overflow: hidden; background: var(--sky); }
+.hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.top { position: relative; z-index: 3; padding: 18px max(5vw, 20px) 0; }
+nav { display: flex; gap: 22px; justify-content: flex-end; font-size: 18px; }
+nav a { text-decoration: none; padding: 10px 0; }
+nav a:hover { text-decoration: underline; }
+.words { margin-top: clamp(12px, 4vh, 48px); }
+.words p { font: 400 clamp(21px, 2.6vw, 29px)/1.3 Daruma, ui-rounded, sans-serif; margin: 12px 0 22px; }
+.btn { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-size: 20px; line-height: 1; padding: 17px 26px; border-radius: 99px; }
+.btn:hover { background: #48443b; }
+.pill { position: absolute; z-index: 4; left: max(5vw, 20px); bottom: 22px; font-size: 17px; line-height: 1; padding: 14px 20px; border: 0; border-radius: 99px; background: #fffdf8; color: var(--ink); cursor: pointer; }
+.pill:hover { background: #fff; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 4vw, 56px); margin: 44px 0 0; padding: 0; list-style: none; }
+.shot { width: 100%; max-width: 300px; border-radius: 34px; margin-bottom: 20px; }
+.monet { background: var(--lily); color: #fff; overflow: hidden; }
+.monet .in, .free .in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.pair img { border-radius: 28px; }
+.pair img:last-child { transform: translateY(36px); }
+.free { background: var(--sky); }
+.free ul { margin: 0 0 18px; padding: 0; list-style: none; font: 400 23px/1.6 Daruma, ui-rounded, sans-serif; }
+.free img { width: min(100%, 300px); margin: 0 auto; border-radius: 34px; }
+.faq { display: grid; grid-template-columns: 1fr 1fr; gap: 34px clamp(32px, 6vw, 88px); margin-top: 36px; }
+.faq p { margin: 0; }
+.more { background: var(--card); }
+.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 40px clamp(32px, 6vw, 88px); margin-top: 32px; }
+.apps article { display: grid; grid-template-columns: 104px 1fr; gap: 22px; align-items: start; }
+.apps img { width: 104px; border-radius: 24px; }
+footer { background: var(--night) url(img/sky-night.jpg) center top / cover; color: #fff; }
+footer .in { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; }
+footer svg { width: 54px; height: 54px; }
+footer b { font: 400 23px/1 Daruma, ui-rounded, sans-serif; margin-right: auto; }
+footer a { padding: 10px 0; }
+@media (max-width: 760px) {
+  .monet .in, .free .in, .faq, .apps { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .steps li { display: grid; grid-template-columns: 42% 1fr; gap: 20px; align-items: center; }
+  .shot { margin: 0; border-radius: 22px; }
+  .pair { gap: 14px; margin-bottom: 36px; }
+  .free img { width: 240px; }
+  footer b { width: 100%; }
+}
+:lang(ja) body { font-family: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", "BIZ UDPGothic", "Yu Gothic UI", Meiryo, sans-serif; line-height: 1.85; line-break: strict; }
+:lang(ja) :is(h2, h3, .words p) { word-break: keep-all; overflow-wrap: anywhere; line-height: 1.4; }
+:lang(ja) h2 { font-size: clamp(28px, 3.8vw, 44px); }
+:lang(ja) h3 { font-size: 21px; }
+:lang(ja) p { max-width: 36em; }
